@@ -36,8 +36,5 @@ Final Task/
 ├── js/
 └── Resources/
 
-## Live Demo
-
-
 ## Author
 Developed by [Ruhama Laike]
