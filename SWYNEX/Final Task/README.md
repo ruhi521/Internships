@@ -37,7 +37,7 @@ Final Task/
 └── Resources/
 
 ## Live Demo
-Add your Vercel deployment link here.
+
 
 ## Author
 Developed by [Ruhama Laike]
