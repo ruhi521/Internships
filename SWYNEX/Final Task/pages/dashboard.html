@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Dashboard</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2 class="logo">TaskNest</h2>
+
+        <ul class="nav-links">
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="dashboard.html">Tasks</a></li>
+            <li><a href="weather.html">Weather</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="dashboard-container">
+
+        <h1>Task Manager Dashboard</h1>
+
+        <div class="welcome-banner">
+    <h2>Welcome Back 👋</h2>
+<p>
+Track tasks, stay organized, and boost your productivity.
+</p>
+</div>
+
+        <div class="stats-container">
+
+            <div class="card">
+    <h3>Completion Rate</h3>
+    <p id="completionRate">0%</p>
+</div>
+
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="task-section">
+
+    <div class="task-input-container">
+
+    <input
+        type="text"
+        id="taskInput"
+        placeholder="Task Name"
+    >
+
+    <select id="priority">
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+    </select>
+
+    <input
+        type="date"
+        id="dueDate"
+    >
+
+    <button id="addTaskBtn">
+        Add Task
+    </button>
+
+</div>
+
+<div class="search-container">
+    <input
+        type="text"
+        id="searchTask"
+        placeholder="Search tasks..."
+    >
+</div>
+
+<ul id="taskList"></ul>
+
+
+</div>
+
+    <script src="../js/dashboard.js"></script>
+
+<footer class="footer">
+    <p>© 2026 TaskNest | Swynix Internship Project</p>
+</footer>
+
+</body>
+</html>
